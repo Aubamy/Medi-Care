@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import './App.css'
 
 import AdminLayout from './admin/layout/AdminLayout';
+import AdminDashboard from './admin/AdminDashboard';
 
 import Home from './pages/Home';
 import Login from './pages/Login';
@@ -24,6 +25,7 @@ createRoot(document.getElementById('root')!).render(
       <Route path="/checkout" element={<Checkout />} />
       <Route path="/products" element={<Products />} />
       <Route path="/admindashboard" element={<AdminLayout />} />
+      <Route path="/Dashboard" element={<AdminDashboard />} />
     </Routes>
   </BrowserRouter>
 
